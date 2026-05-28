@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All about orange</title>
+    <style>
+        /* Updated body style with an orange gradient */
+        body {
+            background: linear-gradient(135deg, #ffaa44, #d35400);
+            background-attachment: fixed; /* Keeps the gradient fixed while scrolling */
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #222;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            box-sizing: border-box;
+        }
+
+        /* Container to keep text highly readable against the gradient */
+        .main-container {
+            max-width: 750px;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            color: #d35400;
+            text-align: center;
+            font-size: 2.8em;
+            margin-top: 0;
+        }
+
+        h2 {
+            color: #e67e22;
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 1.1em;
+        }
+
+        /* Horizontal rule styling */
+        hr {
+            border: 0;
+            height: 2px;
+            background: #e67e22;
+            margin: 40px 0;
+        }
+
+        .media-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 20px;
+            background: #fafafa;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+
+        video, audio {
+            max-width: 100%;
+            margin-top: 10px;
+        }
+
+        .multimedia-group {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <h1>All About Orange!</h1>
+        <p style="text-align: center; font-style: italic;">Exploring the energy, warmth, and fun of the color orange.</p>
+        
+	<hr>
+	<p>This website was created to show others how to publish a simple webpage to the internet.  It includes pictures, images, music and a video. </p> 
+
+        <hr>
+        <h2>Orange in Nature</h2>
+        <p>Orange is a color closely tied to warmth, transition, and changing seasons. Perhaps its most breathtaking appearance is during a vivid sunset, where the entire sky glows as a backdrop for nature in motion.</p>
+        <div class="media-box">
+            <img src="sunset.png" alt="Orange Sunset">
+        </div>
+        
+        <hr>
+        <h2>Orange in Pop Culture</h2>
+        <p>When it comes to unforgettable characters, orange often takes center stage to project a bold, quirky personality. Look no further than Garfield, everyone's favorite lasagna-loving, Monday-hating cartoon cat.</p>
+        <div class="media-box">
+            <img src="Garfield.GIF" alt="Garfield the Cat">
+        </div>
+        
+        <hr>
+        <h2>Orange on the Move</h2>
+        <p>In design, applying an orange coat to a vehicle gives it an instant retro, playful charm. It turns standard transport into something completely memorable and stylish.</p>
+        <div class="media-box">
+            <img src="Car.png" alt="Orange Car" style="max-width: 450px;">
+        </div>
+        
+        <hr>
+        <h2>Orange Expressions</h2>
+        <p>A classic, blazing star graphic bursts with intense orange energy, symbolizing creativity, success, and cosmic heat.</p>
+        <div class="media-box">
+            <img src="star.GIF" alt="Orange Star">
+        </div>
+        
+        <hr>
+        <h2>The Orange Vibe (Multimedia)</h2>
+        <p>Immerse yourself completely in the sight and sound of orange. Watch the colorful dancing musical notes fly by and listen to a lively, upbeat track that brings the essence of the color to life.</p>
+        
+        <div class="media-box">
+            <div class="multimedia-group">
+                <div style="text-align: center;">
+                    <p style="font-weight: bold; margin-bottom: 5px;">Visualizing the Rhythm:</p>
+                    <video controls width="100%">
+                        <source src="video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                
+                <div style="text-align: center;">
+                    <p style="font-weight: bold; margin-bottom: 5px;">Listen to the Orange Soundtrack:</p>
+                    <audio controls style="width: 100%;">
+                        <source src="music.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
